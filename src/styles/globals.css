@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "./base.css";
+@import "./typography.css";
+@import "../design-system/noir/tokens.css";
+@import "../design-system/heritage/tokens.css";
+@import "../design-system/evolution/tokens.css";
+
+/**
+ * Expose the semantic tokens to Tailwind's utility generator.
+ *
+ * `inline` makes the generated utilities reference `var(--ds-...)` directly,
+ * so a utility such as `bg-canvas` resolves against the nearest
+ * `[data-design]` scope. This is what allows one component to serve all three
+ * directions without importing a single variant value.
+ */
+@theme inline {
+  --color-canvas: var(--ds-color-canvas);
+  --color-surface: var(--ds-color-surface);
+  --color-surface-raised: var(--ds-color-surface-raised);
+  --color-ink: var(--ds-color-ink);
+  --color-ink-muted: var(--ds-color-ink-muted);
+  --color-accent: var(--ds-color-accent);
+  --color-accent-strong: var(--ds-color-accent-strong);
+  --color-on-accent: var(--ds-color-on-accent);
+  --color-line: var(--ds-color-line);
+  --color-line-strong: var(--ds-color-line-strong);
+  --color-inverse-canvas: var(--ds-color-inverse-canvas);
+  --color-inverse-ink: var(--ds-color-inverse-ink);
+
+  --font-display: var(--ds-font-display);
+  --font-text: var(--ds-font-text);
+  --font-label: var(--ds-font-label);
+  --font-data: var(--ds-font-mono);
+
+  --radius-control: var(--ds-radius-control);
+  --radius-card: var(--ds-radius-card);
+
+  --spacing-section: var(--ds-space-section-y);
+  --spacing-gutter: var(--ds-space-gutter);
+  --shadow-card: var(--ds-shadow-card);
+
+  /*
+   * Neutral shell utilities (bg-shell-canvas, text-shell-muted, ...).
+   * These are chrome only and must never be used inside a design system.
+   */
+  --color-shell-canvas: var(--shell-canvas);
+  --color-shell-surface: var(--shell-surface);
+  --color-shell-ink: var(--shell-ink);
+  --color-shell-muted: var(--shell-muted);
+  --color-shell-line: var(--shell-line);
+}

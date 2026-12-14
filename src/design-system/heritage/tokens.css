@@ -1,0 +1,80 @@
+[data-design="heritage"] {
+  color-scheme: light;
+  --ds-color-canvas: #fff9f5;
+  --ds-color-surface: #ffffff;
+  --ds-color-surface-raised: #ffffff;
+  --ds-color-ink: #18191d;
+  --ds-color-ink-muted: #5e626c;
+  --ds-color-accent: #d71920;
+  --ds-color-accent-strong: #a90e17;
+  --ds-color-on-accent: #ffffff;
+  --ds-color-secondary: #161f35;
+  --ds-color-on-secondary: #ffffff;
+  --ds-color-signal: #ffd23f;
+  --ds-color-on-signal: #18191d;
+  --ds-color-line: #e6d9d5;
+  --ds-color-line-strong: #b9a9a5;
+  --ds-color-inverse-canvas: #161f35;
+  --ds-color-inverse-ink: #ffffff;
+  --ds-color-focus: #d71920;
+
+  --ds-font-display: var(--font-archivo), sans-serif;
+  --ds-font-text: var(--font-newsreader), Georgia, serif;
+  --ds-font-label: var(--font-archivo), sans-serif;
+  --ds-font-mono: var(--font-archivo), monospace;
+
+  --ds-text-display: clamp(3.5rem, 9vw, 8rem);
+  --ds-text-h1: clamp(2.7rem, 5vw, 5rem);
+  --ds-text-h2: clamp(2rem, 3.5vw, 3.5rem);
+  --ds-text-h3: 1.4rem;
+  --ds-text-body-lg: 1.2rem;
+  --ds-text-body: 1.05rem;
+  --ds-text-small: .9rem;
+  --ds-text-caption: .75rem;
+  --ds-text-eyebrow: .7rem;
+  --ds-text-button: .75rem;
+
+  --ds-leading-display: .9;
+  --ds-leading-heading: 1;
+  --ds-leading-body: 1.65;
+  --ds-leading-small: 1.5;
+  --ds-leading-caption: 1.4;
+
+  --ds-tracking-display: -.04em;
+  --ds-tracking-heading: -.025em;
+  --ds-tracking-eyebrow: .16em;
+  --ds-tracking-label: .12em;
+  --ds-tracking-button: .1em;
+
+  --ds-weight-display: 800;
+  --ds-weight-heading: 700;
+  --ds-weight-control: 700;
+  --ds-weight-label: 600;
+  --ds-display-transform: uppercase;
+  --ds-control-transform: uppercase;
+  --ds-measure: 65ch;
+
+  --ds-space-section-y: clamp(4rem, 7vw, 6rem);
+  --ds-space-block: 2.5rem;
+  --ds-space-gutter: clamp(1.25rem, 3vw, 2.5rem);
+  --ds-space-card: 1.75rem;
+  --ds-space-button-x: 1.75rem;
+  --ds-space-button-y: .95rem;
+
+  --ds-radius-control: 2px;
+  --ds-radius-card: 2px;
+  --ds-border-hairline: 1px;
+  --ds-shadow-card: 7px 7px 0 rgb(22 31 53 / .08);
+
+  --ds-container-narrow: 46rem;
+  --ds-container-default: 76rem;
+  --ds-container-wide: 84rem;
+  --ds-grid-columns: 12;
+
+  --ds-motion-duration-fast: 140ms;
+  --ds-motion-duration-base: 420ms;
+  --ds-motion-ease-standard: cubic-bezier(.22, 1, .36, 1);
+  --ds-motion-ease-enter: cubic-bezier(.22, 1, .36, 1);
+  --ds-motion-distance: 14px;
+  --ds-motion-stagger: 75ms;
+}

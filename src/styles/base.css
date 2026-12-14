@@ -1,0 +1,80 @@
+/**
+ * Base styles shared by every route.
+ *
+ * This file deliberately contains no brand colours. Brand colour belongs to a
+ * design-system scope. The neutral shell values below are only for the shared
+ * application chrome, never for the content of a variant page.
+ */
+@layer base {
+  /**
+   * Neutral application-shell values.
+   *
+   * These are NOT design-system tokens. They exist for navigation, the overview
+   * and comparison pages, so the shell does not become a fourth visual
+   * direction. Never use them inside a NOIR, HERITAGE or E-VOLUTION page.
+   */
+  :root {
+    --shell-canvas: #f2f1ec;
+    --shell-surface: #faf9f4;
+    --shell-ink: #16150f;
+    --shell-muted: #5f5b50;
+    --shell-line: #d8d4c8;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--shell-canvas);
+    color: var(--shell-ink);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img,
+  svg,
+  video {
+    display: block;
+    max-width: 100%;
+  }
+
+  /* Neutral shell focus. Each direction overrides the colour below. */
+  :focus-visible {
+    outline: 2px solid var(--shell-ink);
+    outline-offset: 3px;
+    border-radius: 1px;
+  }
+
+  /* Each direction owns its focus ring through `--ds-color-focus`. */
+  [data-design] :focus-visible,
+  [data-design]:focus-visible {
+    outline-color: var(--ds-color-focus);
+  }
+
+  [data-design] ::selection {
+    background-color: var(--ds-color-accent);
+    color: var(--ds-color-on-accent);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

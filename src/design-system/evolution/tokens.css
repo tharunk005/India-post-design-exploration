@@ -1,0 +1,77 @@
+[data-design="evolution"] {
+  color-scheme: light;
+  --ds-color-canvas: #f5f8fc;
+  --ds-color-surface: #ffffff;
+  --ds-color-surface-raised: #ffffff;
+  --ds-color-ink: #10243a;
+  --ds-color-ink-muted: #586b80;
+  --ds-color-accent: #1768b3;
+  --ds-color-accent-strong: #104e8b;
+  --ds-color-on-accent: #ffffff;
+  --ds-color-accent-soft: #e4f0fc;
+  --ds-color-line: #dce5ee;
+  --ds-color-line-strong: #b8c8d8;
+  --ds-color-inverse-canvas: #10243a;
+  --ds-color-inverse-ink: #ffffff;
+  --ds-color-focus: #1768b3;
+
+  --ds-font-display: var(--font-space-grotesk), sans-serif;
+  --ds-font-text: var(--font-manrope), sans-serif;
+  --ds-font-label: var(--font-jetbrains-mono), monospace;
+  --ds-font-mono: var(--font-jetbrains-mono), monospace;
+
+  --ds-text-display: clamp(3rem, 6.5vw, 6.5rem);
+  --ds-text-h1: clamp(2.4rem, 4.5vw, 4.5rem);
+  --ds-text-h2: clamp(1.9rem, 3vw, 3rem);
+  --ds-text-h3: 1.3rem;
+  --ds-text-body-lg: 1.125rem;
+  --ds-text-body: 1rem;
+  --ds-text-small: .875rem;
+  --ds-text-caption: .75rem;
+  --ds-text-eyebrow: .6875rem;
+  --ds-text-button: .8rem;
+
+  --ds-leading-display: .98;
+  --ds-leading-heading: 1.12;
+  --ds-leading-body: 1.7;
+  --ds-leading-small: 1.55;
+  --ds-leading-caption: 1.45;
+
+  --ds-tracking-display: -.05em;
+  --ds-tracking-heading: -.03em;
+  --ds-tracking-eyebrow: .12em;
+  --ds-tracking-label: .08em;
+  --ds-tracking-button: .02em;
+
+  --ds-weight-display: 600;
+  --ds-weight-heading: 600;
+  --ds-weight-control: 600;
+  --ds-weight-label: 500;
+  --ds-display-transform: none;
+  --ds-control-transform: none;
+  --ds-measure: 72ch;
+
+  --ds-space-section-y: clamp(4rem, 7vw, 6rem);
+  --ds-space-block: 2rem;
+  --ds-space-gutter: clamp(1.25rem, 3vw, 2.5rem);
+  --ds-space-card: 1.5rem;
+  --ds-space-button-x: 1.5rem;
+  --ds-space-button-y: .85rem;
+
+  --ds-radius-control: 8px;
+  --ds-radius-card: 14px;
+  --ds-border-hairline: 1px;
+  --ds-shadow-card: 0 12px 35px -25px rgb(16 36 58 / .3);
+
+  --ds-container-narrow: 48rem;
+  --ds-container-default: 78rem;
+  --ds-container-wide: 90rem;
+  --ds-grid-columns: 12;
+
+  --ds-motion-duration-fast: 160ms;
+  --ds-motion-duration-base: 350ms;
+  --ds-motion-ease-standard: cubic-bezier(.2, 0, 0, 1);
+  --ds-motion-ease-enter: cubic-bezier(.2, 0, 0, 1);
+  --ds-motion-distance: 10px;
+  --ds-motion-stagger: 60ms;
+}
